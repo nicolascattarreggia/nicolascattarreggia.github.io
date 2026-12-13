@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.author.name }} — {{ site.description }}{% else %}{{ page.title }} — {{ site.author.name }}{% endif %}</title>
+  <meta name="description" content="{% if page.excerpt_text %}{{ page.excerpt_text }}{% else %}{{ site.description }}{% endif %}">
+  <meta property="og:title" content="{% if page.url == "/" %}{{ site.author.name }}{% else %}{{ page.title }} — {{ site.author.name }}{% endif %}">
+  <meta property="og:site_name" content="{{ site.author.name }}">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/images/foto-profilo.jpg">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+  <link rel="stylesheet" href="/assets/css/minimal.css">
+  {% include analytics.html %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="/">{{ site.author.name }}</a>
+      <nav class="site-nav" aria-label="Menu principale">
+        {% for item in site.data.navigation.minimal %}<a href="{{ item.url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap page-main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
+      <span>Dipartimento di Ingegneria Strutturale e Geotecnica · Sapienza Università di Roma</span>
+    </div>
+  </footer>
+</body>
+</html>

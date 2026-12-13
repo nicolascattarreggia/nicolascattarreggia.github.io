@@ -1,0 +1,10 @@
+<article class="tile">
+  <div class="tile-logo">{% if include.p.logo and include.p.logo != "" %}<img src="{{ include.p.logo }}" alt="Logo {{ include.p.short_name }}" loading="lazy">{% endif %}</div>
+  <div class="tile-top">
+    <span class="tile-name">{{ include.p.short_name }}</span>
+    <span class="meta">{{ include.p.period }}</span>
+  </div>
+  <h3>{{ include.p.title }}</h3>
+  <p>{{ include.p.description }}</p>
+  <span class="meta">{{ include.p.role }} · {{ include.p.funding }}</span>
+</article>

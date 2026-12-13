@@ -1,0 +1,28 @@
+# Le etichette (tags) seguono l'ordine: struttura · azione · modellazione · attività.
+intro: >-
+  Una selezione di attività di consulenza scientifica su valutazione strutturale, ingegneria forense, sicurezza antincendio e adeguamento sismico.
+
+items:
+  - title: "Scenari d’incendio in ponti reticolari in acciaio"
+    description: "Individuazione e selezione degli scenari d’incendio di progetto e supervisione della modellazione con Fire Dynamics Simulator (FDS) per la valutazione della sicurezza antincendio di nuovi ponti reticolari in acciaio."
+    tags: ["Ponte", "Incendio", "FDS", "Valutazione della sicurezza antincendio"]
+
+  - title: "Valutazione sismica e adeguamento di chiese storiche in muratura nei Paesi Bassi, soggette a sismicità indotta"
+    description: "Analisi strutturali avanzate con modelli Applied Element Method (AEM) per valutare la vulnerabilità sismica allo stato di fatto e l’efficacia degli interventi. Attività svolta tramite RESISK S.r.l."
+    tags: ["Chiese in muratura", "Sisma indotto", "AEM", "Valutazione e rinforzo"]
+
+  - title: "Valutazione sismica e progetto di adeguamento della cupola della Chiesa di San Marco a L’Aquila"
+    description: "Modello AEM, validato sul danno osservato dopo il sisma, per stimare la capacità residua sotto carichi verticali e sismici, allo stato di fatto e dopo gli interventi di rinforzo e miglioramento sismico, tramite analisi dinamiche non lineari."
+    tags: ["Chiesa (cupola)", "Sisma", "AEM", "Valutazione e rinforzo"]
+
+  - title: "Valutazione strutturale dello Stadio San Siro di Milano"
+    description: "Modelli AEM per valutare carichi, accelerazioni e spostamenti critici indotti dalla folla e i possibili meccanismi di collasso, caratterizzando la risposta sotto eccitazioni dinamiche simulate."
+    tags: ["Stadio", "Folla", "AEM", "Valutazione della sicurezza"]
+
+  - title: "Studi forensi sul crollo del Ponte Morandi a Genova"
+    description: "Modelli di componente e globali della struttura crollata, con analisi FE, AEM e MCFT, per valutarne le prestazioni sotto carichi ordinari ed eccezionali, indagare le cause del crollo, la robustezza e i meccanismi di rottura."
+    tags: ["Ponte", "Carichi ordinari ed eccezionali", "FEM · AEM · MCFT", "Analisi forense del crollo"]
+
+  - title: "Isolamento sismico di un lungo viadotto metropolitano a più campate a Bogotá, Colombia"
+    description: "Modelli FE non lineari per confrontare sistemi di isolamento alternativi (isolatori elastomerici con nucleo in piombo e a superficie curva), considerando l’interazione terreno-struttura e binario-struttura per le verifiche di esercizio della metropolitana."
+    tags: ["Viadotto metropolitano", "Sisma", "FEM", "Progetto dell’isolamento sismico"]

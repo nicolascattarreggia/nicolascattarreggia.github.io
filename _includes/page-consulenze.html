@@ -1,0 +1,13 @@
+{% assign k = site.data.consulenze %}
+<div class="page-head">
+  <h1>Consulenze</h1>
+  <p>{{ k.intro }}</p>
+</div>
+<div class="tiles">
+  {% for c in k.items %}<article class="tile">
+    <h2>{{ c.title }}</h2>
+    <p>{{ c.description }}</p>
+    <ul class="tags">{% for t in c.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+  </article>
+  {% endfor %}
+</div>

@@ -1,0 +1,178 @@
+/* =========================================================
+   Stile minimal — nicolascattarreggia.it
+   Colore d'accento: rosso Sapienza (#822433)
+   ========================================================= */
+
+:root {
+  --accent: #822433;
+  --accent-dark: #5c1824;
+  --text: #1c1c1c;
+  --text-2: #2a2a2a;
+  --muted: #555555;
+  --muted-2: #666666;
+  --line: #ececec;
+  --line-soft: #f0f0f0;
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-dark); text-decoration: underline; }
+img { max-width: 100%; }
+
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+/* ---------- Header ---------- */
+.site-header { border-top: 3px solid var(--accent); }
+.site-header .wrap {
+  padding-top: 20px; padding-bottom: 20px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px;
+}
+.site-name { font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--text); }
+.site-name:hover { color: var(--text); text-decoration: none; }
+.site-nav { display: flex; overflow-x: auto; max-width: 100%; font-size: 14px; scrollbar-width: none; }
+.site-nav::-webkit-scrollbar { display: none; }
+.site-nav a {
+  padding: 10px 2px 8px; margin: 0 8px; color: var(--muted);
+  border-bottom: 2px solid transparent; white-space: nowrap;
+}
+.site-nav a:first-child { margin-left: 0; }
+.site-nav a:hover { color: var(--text); text-decoration: none; }
+.site-nav a.active { color: var(--text); font-weight: 600; border-bottom-color: var(--accent); }
+
+/* ---------- Main ---------- */
+.page-main { padding-top: 64px; padding-bottom: 64px; display: flex; flex-direction: column; gap: 40px; }
+.page-head { display: flex; flex-direction: column; gap: 16px; max-width: 720px; }
+.page-head h1 {
+  margin: 0; font-family: var(--serif); font-size: 40px; line-height: 1.15; font-weight: 600; letter-spacing: -0.01em;
+}
+.page-head p, .page-head .intro { margin: 0; font-size: 17px; line-height: 1.65; color: #444444; }
+.section-title { margin: 0; font-family: var(--serif); font-size: 24px; font-weight: 600; }
+.label {
+  margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-2);
+}
+
+/* ---------- Footer ---------- */
+.site-footer .wrap {
+  padding-top: 24px; padding-bottom: 24px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muted-2);
+}
+
+/* ---------- Home ---------- */
+.hero { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
+.hero img {
+  width: 176px; height: 176px; border-radius: 50%; object-fit: cover; object-position: center 20%; flex-shrink: 0;
+}
+.hero-text { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.hero-text h1 {
+  margin: 0; font-family: var(--serif); font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.01em;
+}
+.hero-roles p { margin: 0; font-size: 18px; line-height: 1.5; }
+.hero-roles span { color: var(--muted-2); }
+.hero-contact { font-size: 14px; font-weight: 500; padding-top: 4px; }
+
+.home-body { display: flex; flex-wrap: wrap; gap: 40px 64px; padding-top: 24px; }
+.home-bio { flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.home-bio p { margin: 0; font-size: 16px; line-height: 1.7; color: var(--text-2); }
+.home-areas { display: flex; flex-direction: column; padding-top: 16px; }
+.home-areas-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 8px; }
+.home-areas-head h2 { margin: 0; font-family: var(--serif); font-size: 22px; font-weight: 600; }
+.home-areas-head a { font-size: 14px; font-weight: 500; white-space: nowrap; }
+.home-areas ol { list-style: none; margin: 0; padding: 0; }
+.home-areas li { display: flex; gap: 14px; align-items: baseline; padding: 8px 0; font-size: 16px; line-height: 1.45; }
+.num { font-size: 13px; font-weight: 600; color: var(--accent); flex-shrink: 0; }
+
+.home-explore { flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.home-explore .label { margin-bottom: 4px; }
+.home-explore a {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 0; border-top: 1px solid var(--line-soft); min-height: 44px; color: var(--text); font-size: 15px;
+}
+.home-explore a:hover { text-decoration: none; color: var(--accent); }
+.home-explore a span[aria-hidden] { color: var(--accent); }
+
+/* ---------- Griglia a riquadri (Ricerca, Progetti, Consulenze, Pubblicazioni) ---------- */
+.tiles {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 1px; background: var(--line); border: 1px solid var(--line);
+}
+.tiles.small { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.tile { background: #ffffff; padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+.tile h2, .tile h3 { margin: 0; font-family: var(--serif); font-size: 21px; line-height: 1.28; font-weight: 600; }
+.tile p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--text-2); }
+.tile .meta { font-size: 13px; line-height: 1.5; color: var(--muted-2); }
+.tile-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; }
+.tile-name { font-size: 14px; font-weight: 600; color: var(--accent); letter-spacing: 0.02em; }
+.tile-logo { height: 56px; display: flex; align-items: center; margin-bottom: 4px; }
+.tile-logo img { max-height: 56px; max-width: 140px; object-fit: contain; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px; list-style: none; margin: 0; padding-left: 0; }
+.tags li { font-size: 12px; color: #444444; padding: 4px 10px; border: 1px solid #e2e2e2; border-radius: 999px; }
+a.tile { color: var(--text); min-height: 96px; gap: 6px; padding: 24px; }
+a.tile:hover { text-decoration: none; background: #fbf7f8; }
+a.tile strong { font-size: 17px; font-weight: 600; color: var(--accent); }
+a.tile span { font-size: 14px; color: var(--muted); }
+
+/* ---------- About (CV) ---------- */
+.cv-section { display: flex; flex-direction: column; }
+.cv-section h2 {
+  margin: 0 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  font-family: var(--serif); font-size: 20px; font-weight: 600;
+}
+.cv-row { display: flex; flex-wrap: wrap; gap: 0 24px; padding: 6px 0; }
+.cv-date { flex: 0 0 140px; font-size: 13px; color: var(--muted-2); line-height: 1.6; padding-top: 1px; }
+.cv-body { flex: 999 1 300px; min-width: 0; font-size: 15px; line-height: 1.55; }
+.cv-title { font-weight: 500; }
+.cv-sub { color: var(--muted); }
+.cv-desc { font-size: 13px; color: var(--muted); line-height: 1.55; padding-top: 2px; }
+
+/* ---------- Didattica ---------- */
+.years { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.year { border-bottom: 1px solid var(--line); }
+.year summary {
+  list-style: none; cursor: pointer; min-height: 56px; display: flex; align-items: center; gap: 16px; padding: 14px 0;
+}
+.year summary::-webkit-details-marker { display: none; }
+.year-label { font-family: var(--serif); font-size: 22px; font-weight: 600; }
+.badge {
+  font-size: 12px; font-weight: 600; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 10px;
+}
+.year-count { margin-left: auto; font-size: 13px; color: var(--muted-2); }
+.chev { width: 18px; height: 18px; transition: transform 0.2s ease; }
+.year[open] .chev { transform: rotate(180deg); }
+.course { padding: 12px 0; border-top: 1px solid #f2f2f2; display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.year .courses { padding-bottom: 12px; }
+.course-main { flex: 999 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.course-title { font-size: 16px; font-weight: 500; line-height: 1.4; }
+.course-prog { font-size: 14px; color: var(--muted); line-height: 1.5; }
+.course-meta { flex: 1 0 200px; font-size: 13px; color: var(--muted-2); line-height: 1.6; }
+
+/* ---------- Opportunità ---------- */
+.two-col { display: flex; flex-wrap: wrap; gap: 40px 64px; }
+.two-col .main { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.two-col .main p { margin: 0; font-size: 16px; line-height: 1.7; color: var(--text-2); }
+.box {
+  flex: 1 1 280px; min-width: 0; border: 1px solid var(--line); padding: 24px;
+  display: flex; flex-direction: column; gap: 12px; align-self: flex-start;
+}
+.box p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-2); }
+.box a { font-size: 15px; font-weight: 600; overflow-wrap: anywhere; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .page-main { padding-top: 40px; padding-bottom: 48px; }
+  .page-head h1 { font-size: 34px; }
+  .hero-text h1 { font-size: 36px; }
+  .hero img { width: 140px; height: 140px; }
+  .tile { padding: 22px; }
+}

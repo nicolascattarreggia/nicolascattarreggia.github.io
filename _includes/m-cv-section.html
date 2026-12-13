@@ -1,0 +1,11 @@
+<section class="cv-section">
+  <h2>{{ include.title }}</h2>
+  {% for it in include.items %}<div class="cv-row">
+    <span class="cv-date">{{ it.date }}</span>
+    <div class="cv-body">
+      <span class="cv-title">{{ it.title }}</span>{% if it.subtitle and it.subtitle != "" %}<span class="cv-sub"> · {{ it.subtitle }}</span>{% endif %}
+      {% if it.description and it.description != "" %}<div class="cv-desc">{{ it.description }}</div>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</section>

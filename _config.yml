@@ -7,12 +7,12 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "en-US"
+locale                   : "it-IT"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Home"
+title                    : "Nicola Scattarreggia"
 title_separator          : "-"
-name                     : &name "Nicola"
-description              : &description "Researcher in Structural Engineering"   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Nicola Scattarreggia"
+description              : &description "Ingegnere Strutturista e Ricercatore in Tecnica delle Costruzioni, Sapienza Università di Roma"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://nicolascattarreggia.it #https://nicolascattarreggia.github.io #https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"

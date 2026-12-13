@@ -1,0 +1,16 @@
+{% assign o = site.data.opportunities %}
+<div class="page-head">
+  <h1>Opportunità</h1>
+  <p>Tesi, dottorato e collaborazioni di ricerca.</p>
+</div>
+<div class="two-col">
+  <div class="main">
+    {% for para in o.intro %}<p>{{ para }}</p>
+    {% endfor %}
+  </div>
+  <aside class="box">
+    <h2 class="label">Come candidarsi</h2>
+    <p>{{ o.contact_note }}</p>
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  </aside>
+</div>

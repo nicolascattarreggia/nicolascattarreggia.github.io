@@ -1,45 +1,34 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
+# Menu del sito (layout "minimal").
+# L'ordine qui è l'ordine nel menu in alto e nell'elenco "Esplora" della home.
+minimal:
+  - title: "Home"
+    url: /
+  - title: "About"
+    url: /cv/
+  - title: "Ricerca"
+    url: /research/
+  - title: "Didattica"
+    url: /teaching/
+  - title: "Progetti"
+    url: /projects/
+  - title: "Pubblicazioni"
+    url: /publications/
+  - title: "Opportunità"
+    url: /opportunities/
+  - title: "Consulenze"
+    url: /consulenze/
 
+# Menu del vecchio tema (non più usato dalle pagine principali, lasciato per le pagine secondarie).
 main:
-  #- title: "Publications"
-   # url: /publications/
-
- # - title: "Talks"
-   # url: /talks/    
-    
-  #- title: "Portfolio"
-  #  url: /portfolio/
-        
-  #- title: "Blog Posts"
-    # url: /year-archive/
-    
-   - title: "CV"
-     url: /cv/
-
-   - title: "Research"
-     url: /research/
-
-   - title: "Teaching"
-     url: /teaching/ 
-
-   - title: "Projects"
-     url: /projects/
-
-   #- title: "People"
-     #url: /people/
-
-   - title: "Opportunities"
-     url: /opportunities/
-    
-   - title: "Publications"
-     url: /publications/
-    
-  #- title: "Guide"
-   # url: /markdown/
+  - title: "CV"
+    url: /cv/
+  - title: "Research"
+    url: /research/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "Projects"
+    url: /projects/
+  - title: "Opportunities"
+    url: /opportunities/
+  - title: "Publications"
+    url: /publications/

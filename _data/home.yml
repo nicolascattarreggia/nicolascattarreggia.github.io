@@ -1,0 +1,6 @@
+# Righe sotto il nome nella home.
+# "note" è facoltativa e compare in grigio dopo il punto.
+roles:
+  - text: "Ingegnere Strutturista"
+  - text: "Ricercatore Tenure Track (RTT) in Tecnica delle Costruzioni"
+    note: "Sapienza Università di Roma"

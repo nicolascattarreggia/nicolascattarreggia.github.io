@@ -1,23 +1,19 @@
 intro: >-
-  My research focuses on the assessment, modelling and retrofit of existing structures and infrastructure under seismic and extreme loading conditions, with particular attention to risk-informed decision-making, collapse mechanisms and sustainability-oriented intervention strategies.
+  La mia ricerca riguarda la valutazione, la modellazione e il retrofit di strutture e infrastrutture esistenti soggette ad azioni sismiche ed eccezionali, con particolare attenzione alle decisioni basate sul rischio, ai meccanismi di collasso e a strategie di intervento orientate alla sostenibilità.
 
 themes:
-  - title: "Existing bridges and infrastructure risk"
-    keywords: ["bridges", "risk assessment", "prioritisation", "management"]
+  - title: "Ponti esistenti e rischio delle infrastrutture"
     description: >-
-      Development and application of risk-based approaches for the assessment and management of existing bridges and infrastructure portfolios, with emphasis on vulnerability, exposure, hazards, condition state and prioritisation of interventions.
+      Sviluppo e applicazione di approcci basati sul rischio per la valutazione e la gestione di ponti esistenti e di portafogli infrastrutturali, con attenzione a vulnerabilità, esposizione, pericolosità, stato di conservazione e priorità degli interventi.
 
-  - title: "Advanced numerical modelling up to collapse"
-    keywords: ["AEM", "FEM", "collapse", "nonlinear analysis"]
+  - title: "Modellazione numerica avanzata fino al collasso"
     description: >-
-      Use of advanced numerical models to investigate the structural response from damage initiation to local and global failure, including progressive collapse mechanisms, load redistribution and, where appropriate, debris and component interaction.
+      Modelli numerici avanzati per studiare la risposta strutturale dall’innesco del danno fino alla rottura locale e globale, inclusi i meccanismi di collasso progressivo, la ridistribuzione dei carichi e, dove rilevante, l’interazione tra detriti e componenti.
 
-  - title: "Seismic assessment and sustainable retrofit"
-    keywords: ["seismic assessment", "retrofit", "life-cycle", "sustainability"]
+  - title: "Valutazione sismica e retrofit sostenibile"
     description: >-
-      Assessment and retrofit of existing reinforced concrete and masonry structures, with attention to performance-based criteria, life-cycle thinking and the integration of structural, environmental and socio-economic consequences in decision-making.
+      Valutazione e adeguamento di strutture esistenti in calcestruzzo armato e muratura, con criteri prestazionali, approccio al ciclo di vita e integrazione delle conseguenze strutturali, ambientali e socio-economiche nel processo decisionale.
 
-  - title: "Forensic structural engineering and extreme events"
-    keywords: ["forensic engineering", "failure analysis", "impact", "fire"]
+  - title: "Ingegneria forense ed eventi estremi"
     description: >-
-      Back-analysis and interpretation of structural failures and abnormal loading scenarios, including bridge collapses, impact, fire and other extreme actions, to support a better understanding of failure mechanisms and robustness.
+      Analisi a ritroso e interpretazione di crolli strutturali e scenari di carico eccezionali, tra cui crolli di ponti, impatti, incendi e altre azioni estreme, per comprendere meglio i meccanismi di rottura e la robustezza.

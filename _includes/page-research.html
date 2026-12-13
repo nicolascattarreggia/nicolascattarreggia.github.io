@@ -1,0 +1,13 @@
+{% assign r = site.data.research %}
+<div class="page-head">
+  <h1>Ricerca</h1>
+  <p>{{ r.intro }}</p>
+</div>
+<div class="tiles">
+  {% for t in r.themes %}<article class="tile">
+    <span class="num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+    <h2>{{ t.title }}</h2>
+    <p>{{ t.description }}</p>
+  </article>
+  {% endfor %}
+</div>

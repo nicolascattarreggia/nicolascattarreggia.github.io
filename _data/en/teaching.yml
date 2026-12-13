@@ -1,0 +1,69 @@
+- academic_year: "2026/2027"
+  courses:
+        
+    - course: "Structural Analysis up to Collapse under Extreme Loads: Discrete-Based Modelling"
+      role: "Invited Lecturer"
+      hours: "9 hours"
+      period: "December 2026"
+      programme: "PhD course in Earthquake Engineering"
+      institution: "ROSE School, IUSS Pavia (IT)"
+
+    - course: "Structural Fire Engineering"
+      role: "Lecturer"
+      hours: "60 hours"
+      period: "February – May 2027"
+      programme: "Master Degree in Safety and Civil Protection Engineering"
+      institution: "Sapienza University of Rome, Rome (IT)"
+
+    - course: "Structural Analysis and Design"
+      role: "Lecturer"
+      hours: "90 hours"
+      period: "February – May 2027"
+      programme: "Bachelor & Master Degree in Environmental Engineering"
+      institution: "Sapienza University of Rome, Rome (IT)"
+      
+
+- academic_year: "2025/2026"
+  courses:
+   
+    - course: "Structural Fire Engineering"
+      role: "Lecturer"
+      hours: "60 hours"
+      period: "February – May 2026"
+      programme: "Master Degree in Safety and Civil Protection Engineering"
+      institution: "Sapienza University of Rome, Rome (IT)"
+        
+    - course: "Introduction to Discrete Element Approaches for Structural Analysis"
+      role: "Invited Lecturer"
+      hours: "10 hours"
+      period: "February 2026"
+      programme: "PhD course in Earthquake Engineering"
+      institution: "ROSE School, IUSS Pavia (IT)"
+
+
+- academic_year: "2024/2025"
+  courses:
+    - course: "Introduction to Discrete Element Approaches for Structural Analysis"
+      role: "Lecturer"
+      hours: "12 hours"
+      period: "January 2025"
+      programme: "PhD course in Earthquake Engineering"
+      institution: "ROSE School, IUSS Pavia (IT)"
+
+    - course: "Laboratorio di tecnica delle costruzioni"
+      role: "Lecturer"
+      hours: "22 hours"
+      period: "March - June 2025"
+      programme: "Master Degree in Building engineering-architecture"
+      institution: "University of Pavia, Pavia (IT)"
+
+    - course: "Risk Assessment and Emergency Management of Disasters due to Natural Hazards"
+      role: "Invited Lecturer"
+      hours: "1 hour"
+      period: "September 2024"
+      programme: "PhD course in Earthquake Engineering"
+      institution: "ROSE School, IUSS Pavia (IT)"
+
+      
+
+

@@ -1,8 +1,7 @@
 ---
-title: "Publications"
+title: "Pubblicazioni"
 permalink: /publications/
-layout: archive
-author_profile: true
+layout: minimal
 ---
 
-{% include publications-template.html %}
+{% capture pagina %}{% include page-publications.html %}{% endcapture %}{{ pagina | strip_newlines | strip }}

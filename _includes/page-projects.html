@@ -1,0 +1,16 @@
+<div class="page-head">
+  <h1>Progetti di ricerca</h1>
+  <p>Progetti nazionali e internazionali, finanziati da enti pubblici e privati.</p>
+</div>
+<section style="display:flex;flex-direction:column;gap:16px">
+  <h2 class="section-title">In corso</h2>
+  <div class="tiles">
+    {% for p in site.data.projects %}{% if p.status == "current" %}{% include m-project.html p=p %}{% endif %}{% endfor %}
+  </div>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+  <h2 class="section-title">Conclusi</h2>
+  <div class="tiles">
+    {% for p in site.data.projects %}{% if p.status == "past" %}{% include m-project.html p=p %}{% endif %}{% endfor %}
+  </div>
+</section>
