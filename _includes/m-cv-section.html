@@ -3,7 +3,7 @@
   {% for it in include.items %}<div class="cv-row">
     <span class="cv-date">{{ it.date }}</span>
     <div class="cv-body">
-      <span class="cv-title">{{ it.title }}</span>{% if it.subtitle and it.subtitle != "" %}<span class="cv-sub"> · {{ it.subtitle }}</span>{% endif %}
+      <span class="cv-title">{% if it.url and it.url != "" %}<a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title }}</a>{% else %}{{ it.title }}{% endif %}</span>{% if it.subtitle and it.subtitle != "" %}<span class="cv-sub"> · {{ it.subtitle }}</span>{% endif %}
       {% if it.description and it.description != "" %}<div class="cv-desc">{{ it.description }}</div>{% endif %}
     </div>
   </div>
