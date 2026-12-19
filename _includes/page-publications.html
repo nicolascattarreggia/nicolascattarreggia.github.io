@@ -1,10 +1,11 @@
+{% include m-lang.html %}
 <div class="page-head">
-  <h1>Pubblicazioni</h1>
-  <p>L’elenco completo e aggiornato delle pubblicazioni è disponibile sul profilo <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
+  <h1>{% if lang == "en" %}Publications{% else %}Pubblicazioni{% endif %}</h1>
+  <p>{% if lang == "en" %}A complete and up-to-date list of publications is available on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.{% else %}L’elenco completo e aggiornato delle pubblicazioni è disponibile sul profilo <a href="{{ site.author.googlescholar }}">Google Scholar</a>.{% endif %}</p>
 </div>
 <div class="tiles small">
-  <a class="tile" href="{{ site.author.googlescholar }}"><strong>Google Scholar →</strong><span>Elenco completo e citazioni</span></a>
-  <a class="tile" href="{{ site.author.scopus }}"><strong>Scopus →</strong><span>Profilo autore</span></a>
+  <a class="tile" href="{{ site.author.googlescholar }}"><strong>Google Scholar →</strong><span>{% if lang == "en" %}Full list and citations{% else %}Elenco completo e citazioni{% endif %}</span></a>
+  <a class="tile" href="{{ site.author.scopus }}"><strong>Scopus →</strong><span>{% if lang == "en" %}Author profile{% else %}Profilo autore{% endif %}</span></a>
   <a class="tile" href="{{ site.author.orcid }}"><strong>ORCID →</strong><span>0000-0002-3297-8068</span></a>
-  <a class="tile" href="{{ site.author.researchgate }}"><strong>ResearchGate →</strong><span>Articoli e full text</span></a>
+  <a class="tile" href="{{ site.author.researchgate }}"><strong>ResearchGate →</strong><span>{% if lang == "en" %}Papers and full texts{% else %}Articoli e full text{% endif %}</span></a>
 </div>

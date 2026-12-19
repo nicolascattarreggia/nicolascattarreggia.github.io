@@ -1,40 +1,40 @@
 # Il primo anno dell'elenco è quello "in corso": compare già aperto.
-# Per un nuovo anno accademico, aggiungilo in cima.
+# Per un nuovo anno accademico, aggiungilo in cima. "hours" è facoltativo.
 - academic_year: "2026/2027"
   courses:
     - course: "Structural Analysis up to Collapse under Extreme Loads: Discrete-Based Modelling"
-      role: "Docente invitato"
+      role: "Docente invitato, in co-docenza"
       hours: "9 ore"
       period: "dicembre 2026"
       programme: "Dottorato in Earthquake Engineering"
       institution: "ROSE School, IUSS Pavia"
 
-    - course: "Progettazione Strutturale Antincendio"
-      role: "Docente"
-      hours: "60 ore"
-      period: "febbraio – maggio 2027"
-      programme: "Laurea Magistrale in Ingegneria della Sicurezza e Protezione Civile"
-      institution: "Sapienza Università di Roma"
-
     - course: "Tecnica delle Costruzioni"
       role: "Docente"
-      hours: "90 ore"
+      hours: "9 CFU"
       period: "febbraio – maggio 2027"
-      programme: "Laurea Triennale e Magistrale in Ingegneria per l’Ambiente e il Territorio"
+      programme: "Laurea Triennale in Ingegneria per l’Ambiente e il Territorio"
+      institution: "Sapienza Università di Roma"
+
+    - course: "Progettazione Strutturale Antincendio"
+      role: "Docente"
+      hours: "6 CFU"
+      period: "febbraio – maggio 2027"
+      programme: "Laurea Magistrale in Ingegneria della Sicurezza e Protezione Civile"
       institution: "Sapienza Università di Roma"
 
 - academic_year: "2025/2026"
   courses:
     - course: "Progettazione Strutturale Antincendio"
       role: "Docente"
-      hours: "60 ore"
+      hours: "6 CFU"
       period: "febbraio – maggio 2026"
       programme: "Laurea Magistrale in Ingegneria della Sicurezza e Protezione Civile"
       institution: "Sapienza Università di Roma"
 
     - course: "Introduction to Discrete Element Approaches for Structural Analysis"
-      role: "Docente invitato"
-      hours: "10 ore"
+      role: "Docente invitato, in co-docenza"
+      hours: "9,5 ore"
       period: "febbraio 2026"
       programme: "Dottorato in Earthquake Engineering"
       institution: "ROSE School, IUSS Pavia"
@@ -42,22 +42,42 @@
 - academic_year: "2024/2025"
   courses:
     - course: "Introduction to Discrete Element Approaches for Structural Analysis"
-      role: "Docente"
-      hours: "12 ore"
+      role: "Docente, in co-docenza"
+      hours: "10 ore"
       period: "gennaio 2025"
       programme: "Dottorato in Earthquake Engineering"
       institution: "ROSE School, IUSS Pavia"
 
-    - course: "Laboratorio di Tecnica delle Costruzioni"
-      role: "Docente"
-      hours: "22 ore"
-      period: "marzo – giugno 2025"
-      programme: "Laurea Magistrale in Ingegneria Edile-Architettura"
-      institution: "Università di Pavia"
-
-    - course: "Risk Assessment and Emergency Management of Disasters due to Natural Hazards"
-      role: "Docente invitato"
+    - course: "Risk Assessment and Emergency Management of Disasters due to Natural Hazards — modulo “Italian Policies for Public Infrastructure”"
+      role: "Docente invitato, corso breve"
       hours: "1 ora"
       period: "settembre 2024"
       programme: "Dottorato in Earthquake Engineering"
+      institution: "ROSE School, IUSS Pavia"
+
+- academic_year: "2023/2024"
+  courses:
+    - course: "Laboratorio di Tecnica delle Costruzioni — modulo di progettazione di strutture in c.a."
+      role: "Co-docenza"
+      hours: "22 ore (1 CFU)"
+      period: "marzo – luglio 2024"
+      programme: "Laurea Magistrale in Ingegneria Edile-Architettura"
+      institution: "Università degli Studi di Pavia"
+
+- academic_year: "2020/2021"
+  courses:
+    - course: "Bridge Structures (Prof. G.M. Calvi)"
+      role: "Lezioni seminariali"
+      hours: "10 ore"
+      period: "dicembre 2020"
+      programme: "Laurea Magistrale e Dottorato in Earthquake Engineering"
+      institution: "ROSE School, IUSS Pavia"
+
+- academic_year: "2019/2020"
+  courses:
+    - course: "Fondazioni ed opere di sostegno (Prof. V. Sheshov)"
+      role: "Supporto alla didattica"
+      hours: ""
+      period: "marzo 2020"
+      programme: "Laurea Magistrale e Dottorato in Earthquake Engineering"
       institution: "ROSE School, IUSS Pavia"

@@ -1,13 +1,13 @@
 ---
 layout: minimal
 ---
-{% assign home = site.data.home %}
+{% include m-lang.html %}
 <section class="hero">
   <img src="/images/foto-profilo.jpg" alt="{{ site.author.name }}">
   <div class="hero-text">
     <h1>{{ site.author.name }}</h1>
     <div class="hero-roles">
-      {% for r in home.roles %}<p>{{ r.text }}{% if r.note %} <span>· {{ r.note }}</span>{% endif %}</p>
+      {% for r in d.home.roles %}<p>{{ r.text }}{% if r.note %} <span>· {{ r.note }}</span>{% endif %}</p>
       {% endfor %}
     </div>
     <div class="hero-contact"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></div>
@@ -16,24 +16,24 @@ layout: minimal
 
 <div class="home-body">
   <div class="home-bio">
-    <h2 class="section-title">Profilo</h2>
+    <h2 class="section-title">{{ t.profile }}</h2>
     {{ content }}
     <div class="home-areas">
       <div class="home-areas-head">
-        <h2>Aree di ricerca</h2>
-        <a href="/research/">Approfondisci →</a>
+        <h2>{{ t.research_areas }}</h2>
+        <a href="{% if lang == "en" %}/en/research/{% else %}/research/{% endif %}">{{ t.read_more }}</a>
       </div>
       <ol>
-        {% for t in site.data.research.themes %}<li><span class="num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><span>{{ t.title }}</span></li>
+        {% for th in d.research.themes %}<li><span class="num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><span>{{ th.title }}</span></li>
         {% endfor %}
       </ol>
     </div>
   </div>
 
   <aside class="home-explore">
-    <h2 class="label">Esplora</h2>
+    <h2 class="label">{{ t.explore }}</h2>
     <div>
-      {% for item in site.data.navigation.minimal %}{% unless item.url == "/" %}<a href="{{ item.url }}"><span>{{ item.title }}</span><span aria-hidden="true">→</span></a>
+      {% for item in nav %}{% unless forloop.first %}<a href="{{ item.url }}"><span>{{ item.title }}</span><span aria-hidden="true">→</span></a>
       {% endunless %}{% endfor %}
     </div>
   </aside>

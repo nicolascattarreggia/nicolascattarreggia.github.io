@@ -1,13 +1,13 @@
-{% assign r = site.data.research %}
+{% include m-lang.html %}
 <div class="page-head">
-  <h1>Ricerca</h1>
-  <p>{{ r.intro }}</p>
+  <h1>{% if lang == "en" %}Research{% else %}Ricerca{% endif %}</h1>
+  <p>{{ d.research.intro }}</p>
 </div>
 <div class="tiles">
-  {% for t in r.themes %}<article class="tile">
+  {% for th in d.research.themes %}<article class="tile">
     <span class="num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
-    <h2>{{ t.title }}</h2>
-    <p>{{ t.description }}</p>
+    <h2>{{ th.title }}</h2>
+    <p>{{ th.description }}</p>
   </article>
   {% endfor %}
 </div>

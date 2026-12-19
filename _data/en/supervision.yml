@@ -1,0 +1,26 @@
+phd:
+  - title: "Atklatli Gebrehiwet — PhD in Earthquake Engineering (ROSE), IUSS Pavia"
+    subtitle: "Co-supervisor, with Prof. R. Monteiro"
+    date: "2027 (exp.)"
+    description: "Topic: modelling, analysis and retrofit of bridges."
+
+theses:
+  - title: "Alessandro Avagliano — MSc in Civil Engineering, Sapienza"
+    subtitle: "Co-advisor, with Prof. F. Brancaleoni and Prof. F. Petrini"
+    date: "2027 (exp.)"
+    description: "L’influenza degli scenari d’incendio sulle scelte di adeguamento nel ciclo di vita: il caso di un cavalcavia (provisional title)."
+
+  - title: "Paolo Petroni — MSc in Civil Engineering, McGill University (Canada)"
+    subtitle: "Co-advisor, with Prof. D. Malomo"
+    date: "2026"
+    description: "Seismic assessment of Eastern Canada’s old transitional masonry buildings using different numerical techniques."
+
+  - title: "Piersilvio De Rosa — MSc in Civil Engineering, Sapienza"
+    subtitle: "Co-advisor, with Prof. P. Franchin"
+    date: "2026"
+    description: "Valutazione e rinforzo di un ponte esistente in cemento armato: impatto economico di diagnosi più accurate."
+
+  - title: "Federico Bellotti — MSc in Civil Engineering, University of Pavia"
+    subtitle: "Co-advisor, with Eng. M. Moratti"
+    date: "2018"
+    description: "Studio con modelli a fibre della risposta sismica di una porzione del viadotto Polcevera."

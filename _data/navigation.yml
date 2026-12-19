@@ -1,5 +1,4 @@
-# Menu del sito (layout "minimal").
-# L'ordine qui è l'ordine nel menu in alto e nell'elenco "Esplora" della home.
+# Menu del sito. L'ordine qui è l'ordine nel menu in alto e nell'elenco "Esplora" della home.
 minimal:
   - title: "Home"
     url: /
@@ -18,7 +17,25 @@ minimal:
   - title: "Consulenze"
     url: /consulenze/
 
-# Menu del vecchio tema (non più usato dalle pagine principali, lasciato per le pagine secondarie).
+minimal_en:
+  - title: "Home"
+    url: /en/
+  - title: "About"
+    url: /en/cv/
+  - title: "Research"
+    url: /en/research/
+  - title: "Teaching"
+    url: /en/teaching/
+  - title: "Projects"
+    url: /en/projects/
+  - title: "Publications"
+    url: /en/publications/
+  - title: "Opportunities"
+    url: /en/opportunities/
+  - title: "Consulting"
+    url: /en/consulting/
+
+# Menu del vecchio tema (usato solo dalle pagine secondarie).
 main:
   - title: "CV"
     url: /cv/

@@ -1,7 +1,23 @@
+{% include m-lang.html %}
 <div class="page-head"><h1>About</h1></div>
-{% include m-cv-section.html title="Posizioni attuali" items=site.data.cv.current %}
-{% include m-cv-section.html title="Posizioni precedenti" items=site.data.cv.past %}
-{% include m-cv-section.html title="Formazione" items=site.data.cv.education %}
-{% include m-cv-section.html title="Premi e riconoscimenti" items=site.data.cv.honours %}
-{% include m-cv-section.html title="Abilitazioni e qualifiche" items=site.data.cv.qualifications %}
-{% include m-cv-section.html title="Associazioni e attività editoriali" items=site.data.cv.editorial %}
+{% if lang == "en" %}
+{% include m-cv-section.html title="Current positions" items=d.cv.current %}
+{% include m-cv-section.html title="Previous positions" items=d.cv.past %}
+{% include m-cv-section.html title="Education" items=d.cv.education %}
+{% include m-cv-section.html title="Awards and honours" items=d.cv.honours %}
+{% include m-cv-section.html title="Qualifications" items=d.cv.qualifications %}
+{% include m-cv-section.html title="Invited talks" items=d.cv.seminars %}
+{% include m-cv-section.html title="Organisation of special sessions" items=d.cv.sessions %}
+{% include m-cv-section.html title="Memberships and peer review" items=d.cv.editorial %}
+{% include m-cv-section.html title="Languages and technical skills" items=d.cv.skills %}
+{% else %}
+{% include m-cv-section.html title="Posizioni attuali" items=d.cv.current %}
+{% include m-cv-section.html title="Posizioni precedenti" items=d.cv.past %}
+{% include m-cv-section.html title="Formazione" items=d.cv.education %}
+{% include m-cv-section.html title="Premi e riconoscimenti" items=d.cv.honours %}
+{% include m-cv-section.html title="Abilitazioni e qualifiche" items=d.cv.qualifications %}
+{% include m-cv-section.html title="Seminari su invito" items=d.cv.seminars %}
+{% include m-cv-section.html title="Organizzazione di sessioni speciali" items=d.cv.sessions %}
+{% include m-cv-section.html title="Affiliazioni e attività di revisione" items=d.cv.editorial %}
+{% include m-cv-section.html title="Lingue e competenze tecniche" items=d.cv.skills %}
+{% endif %}

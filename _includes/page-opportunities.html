@@ -1,16 +1,16 @@
-{% assign o = site.data.opportunities %}
+{% include m-lang.html %}
 <div class="page-head">
-  <h1>Opportunità</h1>
-  <p>Tesi, dottorato e collaborazioni di ricerca.</p>
+  <h1>{% if lang == "en" %}Opportunities{% else %}Opportunità{% endif %}</h1>
+  <p>{% if lang == "en" %}Theses, PhD positions and research collaborations.{% else %}Tesi, dottorato e collaborazioni di ricerca.{% endif %}</p>
 </div>
 <div class="two-col">
   <div class="main">
-    {% for para in o.intro %}<p>{{ para }}</p>
+    {% for para in d.opportunities.intro %}<p>{{ para }}</p>
     {% endfor %}
   </div>
   <aside class="box">
-    <h2 class="label">Come candidarsi</h2>
-    <p>{{ o.contact_note }}</p>
+    <h2 class="label">{% if lang == "en" %}How to apply{% else %}Come candidarsi{% endif %}</h2>
+    <p>{{ d.opportunities.contact_note }}</p>
     <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
   </aside>
 </div>

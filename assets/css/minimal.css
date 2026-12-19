@@ -176,3 +176,19 @@ a.tile span { font-size: 14px; color: var(--muted); }
   .hero img { width: 140px; height: 140px; }
   .tile { padding: 22px; }
 }
+
+/* ---------- Selettore lingua ---------- */
+.nav-row { display: flex; align-items: center; gap: 16px; min-width: 0; max-width: 100%; }
+.nav-row .site-nav { min-width: 0; flex: 1 1 auto; }
+.lang-switch {
+  flex: none; display: flex; align-items: center; gap: 2px; font-size: 13px; font-weight: 600;
+  padding-left: 16px; border-left: 1px solid var(--line);
+}
+.lang-switch a, .lang-switch span { padding: 6px 6px; border-radius: 4px; min-width: 32px; text-align: center; }
+.lang-switch a { color: var(--muted-2); }
+.lang-switch a:hover { color: var(--accent); text-decoration: none; }
+.lang-switch span { color: var(--accent); }
+@media (max-width: 600px) {
+  .nav-row { width: 100%; }
+  .lang-switch { padding-left: 10px; }
+}

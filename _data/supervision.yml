@@ -1,0 +1,27 @@
+# Tutoraggio di dottorandi e tesi di laurea magistrale (in Didattica).
+phd:
+  - title: "Atklatli Gebrehiwet — Dottorato in Earthquake Engineering (ROSE), IUSS Pavia"
+    subtitle: "Co-supervisore, con il Prof. R. Monteiro"
+    date: "2027 (prev.)"
+    description: "Tema: modellazione, analisi e rinforzo di ponti."
+
+theses:
+  - title: "Alessandro Avagliano — Laurea Magistrale in Ingegneria Civile, Sapienza"
+    subtitle: "Correlatore, con il Prof. F. Brancaleoni e il Prof. F. Petrini"
+    date: "2027 (prev.)"
+    description: "L’influenza degli scenari d’incendio sulle scelte di adeguamento nel ciclo di vita: il caso di un cavalcavia (titolo provvisorio)."
+
+  - title: "Paolo Petroni — MSc in Civil Engineering, McGill University (Canada)"
+    subtitle: "Correlatore, con il Prof. D. Malomo"
+    date: "2026"
+    description: "Seismic assessment of Eastern Canada’s old transitional masonry buildings using different numerical techniques."
+
+  - title: "Piersilvio De Rosa — Laurea Magistrale in Ingegneria Civile, Sapienza"
+    subtitle: "Correlatore, con il Prof. P. Franchin"
+    date: "2026"
+    description: "Valutazione e rinforzo di un ponte esistente in cemento armato: impatto economico di diagnosi più accurate."
+
+  - title: "Federico Bellotti — Laurea Magistrale in Ingegneria Civile, Università degli Studi di Pavia"
+    subtitle: "Correlatore, con l’Ing. M. Moratti"
+    date: "2018"
+    description: "Studio con modelli a fibre della risposta sismica di una porzione del viadotto Polcevera."

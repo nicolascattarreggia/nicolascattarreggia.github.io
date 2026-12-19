@@ -1,16 +1,17 @@
+{% include m-lang.html %}
 <div class="page-head">
-  <h1>Progetti di ricerca</h1>
-  <p>Progetti nazionali e internazionali, finanziati da enti pubblici e privati.</p>
+  <h1>{% if lang == "en" %}Research projects{% else %}Progetti di ricerca{% endif %}</h1>
+  <p>{% if lang == "en" %}National and international projects funded by public and private bodies.{% else %}Progetti nazionali e internazionali, finanziati da enti pubblici e privati.{% endif %}</p>
 </div>
 <section style="display:flex;flex-direction:column;gap:16px">
-  <h2 class="section-title">In corso</h2>
+  <h2 class="section-title">{{ t.ongoing }}</h2>
   <div class="tiles">
-    {% for p in site.data.projects %}{% if p.status == "current" %}{% include m-project.html p=p %}{% endif %}{% endfor %}
+    {% for p in d.projects %}{% if p.status == "current" %}{% include m-project.html p=p %}{% endif %}{% endfor %}
   </div>
 </section>
 <section style="display:flex;flex-direction:column;gap:16px">
-  <h2 class="section-title">Conclusi</h2>
+  <h2 class="section-title">{{ t.completed }}</h2>
   <div class="tiles">
-    {% for p in site.data.projects %}{% if p.status == "past" %}{% include m-project.html p=p %}{% endif %}{% endfor %}
+    {% for p in d.projects %}{% if p.status == "past" %}{% include m-project.html p=p %}{% endif %}{% endfor %}
   </div>
 </section>

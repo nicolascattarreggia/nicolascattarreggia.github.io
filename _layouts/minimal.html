@@ -1,13 +1,14 @@
-<!doctype html>
-<html lang="it">
+{% include m-lang.html %}<!doctype html>
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.url == "/" %}{{ site.author.name }} — {{ site.description }}{% else %}{{ page.title }} — {{ site.author.name }}{% endif %}</title>
-  <meta name="description" content="{% if page.excerpt_text %}{{ page.excerpt_text }}{% else %}{{ site.description }}{% endif %}">
-  <meta property="og:title" content="{% if page.url == "/" %}{{ site.author.name }}{% else %}{{ page.title }} — {{ site.author.name }}{% endif %}">
+  <title>{% if page.layout == "home" %}{{ site.author.name }}{% else %}{{ page.title }} — {{ site.author.name }}{% endif %}</title>
+  <meta name="description" content="{% if lang == "en" %}Structural Engineer and Assistant Professor (tenure-track) in Structural Engineering, Sapienza University of Rome{% else %}{{ site.description }}{% endif %}">
+  {% if page.alt_url %}<link rel="alternate" hreflang="{% if lang == "en" %}it{% else %}en{% endif %}" href="{{ site.url }}{{ page.alt_url }}">{% endif %}
+  <meta property="og:title" content="{% if page.layout == "home" %}{{ site.author.name }}{% else %}{{ page.title }} — {{ site.author.name }}{% endif %}">
   <meta property="og:site_name" content="{{ site.author.name }}">
-  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale" content="{% if lang == "en" %}en_GB{% else %}it_IT{% endif %}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ site.url }}/images/foto-profilo.jpg">
@@ -25,10 +26,13 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="site-name" href="/">{{ site.author.name }}</a>
-      <nav class="site-nav" aria-label="Menu principale">
-        {% for item in site.data.navigation.minimal %}<a href="{{ item.url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
-      </nav>
+      <a class="site-name" href="{% if lang == "en" %}/en/{% else %}/{% endif %}">{{ site.author.name }}</a>
+      <div class="nav-row">
+        <nav class="site-nav" aria-label="{{ t.menu_label }}">
+          {% for item in nav %}<a href="{{ item.url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
+        </nav>
+        <div class="lang-switch" role="group" aria-label="{{ t.lang_label }}">{% if lang == "en" %}<a href="{{ page.alt_url | default: '/' }}" hreflang="it" lang="it">IT</a><span aria-current="true">EN</span>{% else %}<span aria-current="true">IT</span><a href="{{ page.alt_url | default: '/en/' }}" hreflang="en" lang="en">EN</a>{% endif %}</div>
+      </div>
     </div>
   </header>
 
@@ -39,7 +43,6 @@
   <footer class="site-footer">
     <div class="wrap">
       <span>© {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
-      <span>Dipartimento di Ingegneria Strutturale e Geotecnica · Sapienza Università di Roma</span>
     </div>
   </footer>
 </body>

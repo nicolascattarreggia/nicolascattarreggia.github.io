@@ -1,0 +1,36 @@
+# Tags follow the order: structure · action · modelling · activity.
+intro: >-
+  A selection of consulting activities in structural assessment, forensic engineering, fire safety and seismic retrofit.
+
+items:
+  - title: "Structural assessment of the second ring of the Giuseppe Meazza (San Siro) Stadium, Milan"
+    description: "Advanced numerical models, including the Applied Element Method (AEM), to assess the structural performance under crowd-induced actions and the potential collapse mechanisms."
+    tags: ["Stadium", "Crowd", "AEM", "Safety assessment"]
+
+  - title: "Forensic investigation of the Morandi Bridge collapse, Genoa"
+    description: "Robustness, extraordinary actions and collapse mechanisms studied with component and global models, including discrete element approaches, to investigate the causes of the collapse."
+    tags: ["Bridge", "Service and extraordinary loads", "FEM · AEM · MCFT", "Forensic collapse analysis"]
+
+  - title: "Transept dome of the Church of San Marco, L’Aquila"
+    description: "Residual capacity assessment and design of safety and seismic risk reduction measures after the 2009 earthquake, using an AEM model validated against the observed damage and nonlinear dynamic analyses."
+    tags: ["Church (dome)", "Earthquake", "AEM", "Assessment and strengthening"]
+
+  - title: "Historic masonry churches in the Netherlands"
+    description: "Seismic assessment and strengthening design with AEM models under induced seismicity. Carried out through RESISK S.r.l. (2025)."
+    tags: ["Masonry churches", "Induced seismicity", "AEM", "Assessment and strengthening"]
+
+  - title: "Masonry buildings in the Groningen area (Netherlands)"
+    description: "Seismic vulnerability assessment and preliminary retrofit design under induced seismicity."
+    tags: ["Masonry buildings", "Induced seismicity", "Assessment and retrofit"]
+
+  - title: "Multi-span bridge in Bogotá (Colombia)"
+    description: "Seismic isolation strategies with lead-rubber and friction pendulum bearings, accounting for soil–structure and track–structure interaction."
+    tags: ["Metro viaduct", "Earthquake", "FEM", "Seismic isolation design"]
+
+  - title: "Fire scenarios in steel truss bridges"
+    description: "Identification of fire scenarios and supervision of Fire Dynamics Simulator (FDS) analyses for structural fire design."
+    tags: ["Bridge", "Fire", "FDS", "Structural fire design"]
+
+  - title: "Historic pier in Gioia Tauro (RC)"
+    description: "Assessment of structural deficiencies and design of extraordinary maintenance works."
+    tags: ["Historic pier", "Deficiency assessment", "Extraordinary maintenance"]

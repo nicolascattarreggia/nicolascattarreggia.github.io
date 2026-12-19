@@ -1,13 +1,14 @@
+{% include m-lang.html %}
 <div class="page-head">
-  <h1>Didattica</h1>
-  <p>Insegnamenti universitari e corsi di dottorato, per anno accademico.</p>
+  <h1>{% if lang == "en" %}Teaching{% else %}Didattica{% endif %}</h1>
+  <p>{% if lang == "en" %}University and doctoral courses by academic year, and supervised theses.{% else %}Insegnamenti universitari e corsi di dottorato, per anno accademico, e tesi seguite.{% endif %}</p>
 </div>
 <div class="years">
-  {% for y in site.data.teaching %}<details class="year"{% if forloop.first %} open{% endif %}>
+  {% for y in d.teaching %}<details class="year"{% if forloop.first %} open{% endif %}>
     <summary>
       <span class="year-label">{{ y.academic_year }}</span>
-      {% if forloop.first %}<span class="badge">In corso</span>{% endif %}
-      <span class="year-count">{{ y.courses.size }} {% if y.courses.size == 1 %}corso{% else %}corsi{% endif %}</span>
+      {% if forloop.first %}<span class="badge">{{ t.current }}</span>{% endif %}
+      <span class="year-count">{{ y.courses.size }} {% if y.courses.size == 1 %}{{ t.course }}{% else %}{{ t.courses }}{% endif %}</span>
       <svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="courses">
@@ -16,10 +17,16 @@
           <span class="course-title">{{ c.course }}</span>
           <span class="course-prog">{{ c.programme }} — {{ c.institution }}</span>
         </div>
-        <span class="course-meta">{{ c.role }} · {{ c.hours }} · {{ c.period }}</span>
+        <span class="course-meta">{{ c.role }}{% if c.hours and c.hours != "" %} · {{ c.hours }}{% endif %} · {{ c.period }}</span>
       </div>
       {% endfor %}
     </div>
   </details>
   {% endfor %}
+</div>
+<div style="display:flex;flex-direction:column;gap:32px;padding-top:16px">
+  <h2 class="section-title">{% if lang == "en" %}Theses and supervision{% else %}Tesi e tutoraggio{% endif %}</h2>
+{% if lang == "en" %}{% include m-cv-section.html title="PhD co-supervision" items=d.supervision.phd %}
+{% include m-cv-section.html title="Master’s theses" items=d.supervision.theses %}{% else %}{% include m-cv-section.html title="Tutoraggio di dottorandi" items=d.supervision.phd %}
+{% include m-cv-section.html title="Tesi di laurea magistrale" items=d.supervision.theses %}{% endif %}
 </div>
